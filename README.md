@@ -1,3 +1,5 @@
+[![Deploy to xmit](https://github.com/adamdjbrett/alfieaward.com/actions/workflows/xmit-deploy.yml/badge.svg?branch=main)](https://github.com/adamdjbrett/alfieaward.com/actions/workflows/xmit-deploy.yml)
+
 [![Netlify Status](https://api.netlify.com/api/v1/badges/4c3b173b-01ac-4460-b8df-b545bfea5659/deploy-status)](https://app.netlify.com/projects/alfieaward/deploys)
 
 # alfieawards.com
@@ -98,3 +100,4 @@ in the purple with the ALFIE logo that is in white
 2. Move newsletter signup into the purple box.
 3. the white at the end should just be the logos
 
+Thanks to [xmit.co](https://xmit.co) for hosting.
