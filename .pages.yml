@@ -1,0 +1,770 @@
+---
+media:
+  input: public/img
+  output: "/img"
+content:
+- name: metadata
+  label: Metadata Website
+  type: file
+  path: _data/metadata.yaml
+  fields:
+  - name: title
+    label: Title
+    type: string
+  - name: description
+    label: Description
+    type: text
+  - name: image
+    label: Image
+    type: image
+  - name: language
+    label: Language
+    type: string
+  - name: locale
+    label: Locale
+    type: string
+  - name: favicon
+    label: Favicon
+    type: image
+  - name: url
+    label: URL
+    type: string
+  - name: metasocial
+    label: Meta Social
+    type: object
+    list: true
+    fields:
+    - name: facebook
+      label: Facebook
+      type: string
+    - name: twitteruser
+      label: Twitter User
+      type: string
+    - name: twitter
+      label: Twitter
+      type: string
+  - name: formspree
+    label: Formspree
+    type: string
+  - name: navbar
+    label: Navbar
+    type: object
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: nav_home
+      label: Nav Home
+      type: object
+      fields:
+      - name: nav
+        label: Title
+        type: string
+      - name: url
+        label: URL
+        type: string
+    - name: nav_about
+      label: Nav 2
+      type: object
+      fields:
+      - name: nav
+        label: Title
+        type: string
+      - name: url
+        label: URL
+        type: string
+    - name: nav_recipients
+      label: Nav Recipients
+      type: object
+      fields:
+      - name: nav
+        label: Title
+        type: string
+      - name: list
+        label: Nav Recipients List
+        type: object
+        list: true
+        fields:
+        - name: nav
+          label: Title
+          type: string
+        - name: url
+          label: URL
+          type: string
+    - name: list
+      label: List
+      type: object
+      list: true
+      fields:
+      - name: nav
+        label: Nav
+        type: string
+      - name: url
+        label: URL
+        type: string
+    - name: button
+      label: Button
+      type: object
+      fields:
+      - name: title
+        label: Title
+        type: string
+      - name: url
+        label: URL
+        type: string
+  - name: founding
+    label: Founding
+    type: object
+    fields:
+    - name: section
+      label: Section
+      type: string
+    - name: info
+      label: Info
+      type: string
+    - name: show_widget
+      label: Show Widget
+      type: boolean
+    - name: title
+      label: Title
+      type: string
+    - name: article
+      label: Article
+      type: object
+      list: true
+      fields:
+      - name: text
+        label: Text
+        type: text
+    - name: button
+      label: Button
+      type: object
+      fields:
+      - name: title
+        label: Title
+        type: string
+      - name: url
+        label: URL
+        type: string
+  - name: alfie
+    label: Alfie
+    type: object
+    fields:
+    - name: section
+      label: Section
+      type: string
+    - name: logo
+      label: Logo
+      type: image
+    - name: image_left_side
+      label: Image Left Side
+      type: boolean
+    - name: info
+      label: Info
+      type: string
+    - name: title
+      label: Title
+      type: string
+    - name: image
+      label: Image
+      type: image
+    - name: text
+      label: Text
+      type: text
+    - name: button
+      label: Button
+      type: object
+      fields:
+      - name: title
+        label: Title
+        type: string
+      - name: url
+        label: URL
+        type: string
+    - name: button2
+      label: Button 2
+      type: object
+      fields:
+      - name: title
+        label: Title
+        type: string
+      - name: url
+        label: URL
+        type: string
+  - name: sponsor
+    label: Sponsor
+    type: object
+    fields:
+    - name: section
+      label: Section
+      type: string
+    - name: title
+      label: Title
+      type: string
+    - name: text
+      label: Text
+      type: string
+    - name: logo
+      label: Logos
+      type: object
+      list: true
+      fields:
+      - name: image
+        label: Logo Image
+        type: image
+      - name: url
+        label: Sponsor URL
+        type: string
+      - name: alt
+        label: Alt Text
+        type: string
+      - name: ratio
+        label: Aspect Ratio
+        type: string
+        description: 'Example: 1/1, 16/9'
+      - name: background
+        label: Frame Background
+        type: string
+        description: 'Example: #fff or #222'
+      - name: hover
+        label: Frame Hover
+        type: string
+        description: 'Example: #fff or #222'
+  - name: newsletter
+    label: Newsletter
+    type: object
+    fields:
+    - name: section
+      label: Section
+      type: string
+    - name: info
+      label: Info
+      type: string
+    - name: title
+      label: Title
+      type: string
+    - name: text
+      label: Text
+      type: string
+  - name: social
+    label: Social
+    type: object
+    fields:
+    - name: twitter
+      label: Twitter
+      type: string
+    - name: facebook
+      label: Facebook
+      type: string
+    - name: instagram
+      label: Instagram
+      type: string
+    - name: web
+      label: Web
+      type: string
+    - name: email
+      label: Email
+      type: string
+  - name: copyrights
+    label: Copyrights
+    type: object
+    fields:
+    - name: text
+      label: Text
+      type: string
+    - name: text1
+      label: Text1
+      type: string
+    - name: text1_url
+      label: Text1 URL
+      type: string
+  - name: author
+    label: Author
+    type: object
+    fields:
+    - name: name
+      label: Name
+      type: string
+    - name: image
+      label: Image
+      type: image
+    - name: about
+      label: About
+      type: string
+    - name: email
+      label: Email
+      type: string
+    - name: url
+      label: URL
+      type: string
+    - name: phone
+      label: Phone
+      type: string
+- name: awardsrer
+  label: Receipents
+  type: collection
+  path: content/recipients
+  fields:
+  - name: info
+    label: Info
+    type: string
+  - name: title
+    label: Title
+    type: string
+  - name: image
+    label: Image
+    type: image
+  - name: download
+    label: Download
+    type: object
+    fields:
+    - name: title
+      label: Text
+      type: string
+    - name: url
+      label: URL
+      type: string
+    - name: show
+      label: Show Download
+      type: boolean
+  - name: button
+    label: Button
+    type: object
+    fields:
+    - name: title
+      label: Text
+      type: string
+    - name: url
+      label: URL
+      type: string
+    - name: show
+      label: Show Button
+      type: boolean
+  - name: image_left_side
+    label: Image On Left Side
+    type: boolean
+  - name: published
+    label: Published
+    type: boolean
+  - name: body
+    label: Body
+    type: rich-text
+  filename: "{primary}.md"
+  operations:
+    create: false
+    delete: false
+- name: index
+  label: Home Page
+  type: file
+  path: content/index.md
+  fields:
+  - name: title
+    label: Title
+    type: string
+  - name: description
+    label: Description
+    type: text
+  - name: image
+    label: Image
+    type: image
+  - name: hero
+    label: Hero
+    type: object
+    fields:
+    - name: title
+      label: Title
+      type: string
+    - name: image
+      label: Image
+      type: image
+    - name: show_button
+      label: Show Button
+      type: boolean
+    - name: article
+      label: Article
+      type: object
+      fields:
+      - name: text
+        label: Text
+        type: text
+      - name: show_button
+        label: Show Button
+        type: boolean
+      - name: button1
+        label: Button 1
+        type: object
+        fields:
+        - name: text
+          label: Text
+          type: string
+        - name: url
+          label: URL
+          type: string
+      - name: button2
+        label: Button 2
+        type: object
+        fields:
+        - name: text
+          label: Text
+          type: string
+        - name: url
+          label: URL
+          type: string
+  - name: video
+    label: Video
+    type: object
+    fields:
+    - name: section
+      label: Section
+      type: string
+    - name: media
+      label: Media
+      type: string
+    - name: title
+      label: Title
+      type: string
+    - name: text
+      label: Text
+      type: object
+      list: true
+      fields:
+      - name: info
+        label: Info
+        type: rich-text
+  - name: article
+    label: Article
+    type: object
+    fields:
+    - name: section
+      label: Section
+      type: string
+    - name: title
+      label: Title
+      type: string
+    - name: image
+      label: Image
+      type: image
+    - name: image_left_side
+      label: Image Left Side
+      type: boolean
+    - name: button
+      label: Button
+      type: object
+      list: true
+      fields:
+      - name: text
+        label: Text
+        type: string
+      - name: url
+        label: URL
+        type: string
+  - name: show_founding
+    label: Show Founding
+    type: boolean
+  - name: show_newsletter
+    label: Show Newsletter
+    type: boolean
+  - name: show_alfie
+    label: Show Alfie
+    type: boolean
+  - name: show_sponsor
+    label: Show Sponsor
+    type: boolean
+  - name: body
+    label: Body
+    type: rich-text
+- name: awards
+  label: Awards
+  type: collection
+  path: content/award
+  fields:
+  - name: title
+    label: Title
+    type: string
+  - name: description
+    label: Description
+    type: text
+  - name: event
+    label: Event
+    type: object
+    fields:
+    - name: date
+      label: Date
+      type: string
+    - name: time
+      label: Time
+      type: string
+    - name: location
+      label: Location
+      type: object
+      list: true
+      fields:
+      - name: info
+        label: Info
+        type: string
+  - name: show_founding
+    label: Show Founding
+    type: boolean
+  - name: show_newsletter
+    label: Show Newsletter
+    type: boolean
+  - name: show_alfie
+    label: Show Alfie
+    type: boolean
+  - name: show_sponsor
+    label: Show Sponsor
+    type: boolean
+  - name: body
+    label: Body
+    type: rich-text
+  filename: "{primary}.md"
+- name: blog
+  label: Blog Posts
+  type: collection
+  path: content/blog
+  fields:
+  - name: title
+    label: Title
+    type: string
+  - name: description
+    label: Description
+    type: text
+  - name: date
+    label: Publication Date
+    type: date
+    options:
+      time: true
+  - name: tags
+    label: Tags
+    type: string
+    description: Separate multiple tags with spaces
+  - name: show_founding
+    label: Show Founding
+    type: boolean
+    default: true
+  - name: show_newsletter
+    label: Show Newsletter
+    type: boolean
+    default: true
+  - name: show_alfie
+    label: Show Alfie
+    type: boolean
+    default: true
+  - name: show_sponsor
+    label: Show Sponsor
+    type: boolean
+    default: true
+  - name: body
+    label: Body
+    type: rich-text
+  filename: "{primary}.md"
+- name: press
+  label: Press Posts
+  type: collection
+  path: content/press
+  fields:
+  - name: title
+    label: Title
+    type: string
+  - name: description
+    label: Description
+    type: text
+  - name: canonical_url
+    label: Canonical Url
+    type: string
+  - name: bvutton
+    label: Button
+    type: object
+    fields:
+    - name: text
+      label: Button Text
+      type: string
+    - name: url
+      label: Button URL
+      type: string
+  - name: date
+    label: Publication Date
+    type: date
+    options:
+      time: true
+  - name: show_founding
+    label: Show Founding
+    type: boolean
+    default: true
+  - name: show_newsletter
+    label: Show Newsletter
+    type: boolean
+    default: true
+  - name: show_alfie
+    label: Show Alfie
+    type: boolean
+    default: true
+  - name: show_sponsor
+    label: Show Sponsor
+    type: boolean
+    default: true
+  - name: body
+    label: Body
+    type: rich-text
+  filename: "{primary}.md"
+- name: gallery
+  label: Gallery
+  type: collection
+  path: content/gallery
+  fields:
+  - name: title
+    label: Title
+    type: string
+  - name: description
+    label: Description
+    type: text
+  - name: image
+    label: Image
+    type: image
+  - name: date
+    label: Date
+    type: date
+    options:
+      time: true
+  filename: "{primary}.md"
+- name: awa-awards
+  label: Awards Page Setup
+  type: file
+  path: content/awards.md
+  fields:
+  - name: title
+    label: Title
+    type: string
+  - name: description
+    label: Description
+    type: text
+  - name: image
+    label: Image
+    type: image
+  - name: pagination
+    label: Pagination
+    type: object
+    fields:
+    - name: size
+      label: Size
+      type: number
+    - name: reverse
+      label: Reverse
+      type: boolean
+  - name: show_founding
+    label: Show Founding
+    type: boolean
+    default: false
+  - name: show_newsletter
+    label: Show Newsletter
+    type: boolean
+    default: false
+  - name: show_alfie
+    label: Show Alfie
+    type: boolean
+    default: false
+  - name: show_sponsor
+    label: Show Sponsor
+    type: boolean
+    default: false
+- name: blogSetup
+  label: Blog Page Setup
+  type: file
+  path: content/blog.md
+  fields:
+  - name: title
+    label: Title
+    type: string
+  - name: description
+    label: Description
+    type: text
+  - name: pagination
+    label: Pagination
+    type: object
+    fields:
+    - name: size
+      label: Size
+      type: number
+    - name: reverse
+      label: Reverse
+      type: boolean
+  - name: show_founding
+    label: Show Founding
+    type: boolean
+    default: false
+  - name: show_newsletter
+    label: Show Newsletter
+    type: boolean
+    default: false
+  - name: show_alfie
+    label: Show Alfie
+    type: boolean
+    default: false
+  - name: show_sponsor
+    label: Show Sponsor
+    type: boolean
+    default: false
+- name: pressSetup
+  label: Press Page Setup
+  type: file
+  path: content/press.md
+  fields:
+  - name: title
+    label: Title
+    type: string
+  - name: description
+    label: Description
+    type: text
+  - name: pagination
+    label: Pagination
+    type: object
+    fields:
+    - name: size
+      label: Size
+      type: number
+    - name: reverse
+      label: Reverse
+      type: boolean
+  - name: show_founding
+    label: Show Founding
+    type: boolean
+    default: false
+  - name: show_newsletter
+    label: Show Newsletter
+    type: boolean
+    default: false
+  - name: show_alfie
+    label: Show Alfie
+    type: boolean
+    default: false
+  - name: show_sponsor
+    label: Show Sponsor
+    type: boolean
+    default: false
+- name: gallerySetup
+  label: Gallery Page Setup
+  type: file
+  path: content/gallery.md
+  fields:
+  - name: title
+    label: Title
+    type: string
+  - name: description
+    label: Description
+    type: text
+  - name: show_founding
+    label: Show Founding
+    type: boolean
+    default: false
+  - name: show_newsletter
+    label: Show Newsletter
+    type: boolean
+    default: false
+  - name: show_alfie
+    label: Show Alfie
+    type: boolean
+    default: false
+  - name: show_sponsor
+    label: Show Sponsor
+    type: boolean
+    default: false
