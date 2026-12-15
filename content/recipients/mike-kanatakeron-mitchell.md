@@ -32,4 +32,4 @@ His thirty years as a First Nation representative to Lacrosse Canada, the Canadi
 
 As a recipient of the Alfie Jacques Ambassador Award, Mike Mitchell is honored for a life lived in service to both people and game. Through Haudenosaunee leadership, cultural stewardship, and a deep familial commitment to lacrosse, he embodies the values Alfie Jacques stood for---integrity, humility, and an unwavering devotion to the sacred origins of the Creator's Game.
 
-The 2026 Alfie Jacques Ambassador Award ceremony will be held in Syracuse, New York, on September 11. Visit [www.alfieaward.com](http://www.alfieaward.com/) for more information.
+The 2026 Alfie Jacques Ambassador Award ceremony will be held in Syracuse, New York, on September 11. Visit [alfieaward.com](http://alfieaward.com/) for more information.

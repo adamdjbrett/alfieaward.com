@@ -4,7 +4,7 @@
 
 # alfieawards.com
 
-Official site for [https://www.alfieaward.com](https://www.alfieaward.com)
+Official site for [https://alfieaward.com](https://alfieaward.com)
 
 
 

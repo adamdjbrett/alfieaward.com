@@ -31,7 +31,7 @@ Kennedy's leadership reached a defining moment in 2022 during preparations for t
 
 Together, Starsia, Kennedy, and Mitchell have demonstrated the way in which lacrosse brings people together. They all look at the game as something that reaches beyond wins.
 
-The 2026 Alfie Jacques Ambassador Award ceremony will be held in Syracuse, New York, on September 11. Visit [www.alfieaward.com](http://www.alfieaward.com/) for more information.
+The 2026 Alfie Jacques Ambassador Award ceremony will be held in Syracuse, New York, on September 11. Visit [alfieaward.com](http://alfieaward.com/) for more information.
 
 ```
 Ireland photos by Tom Berry

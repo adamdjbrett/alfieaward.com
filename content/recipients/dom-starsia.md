@@ -40,4 +40,4 @@ Through intensity balanced with humility, and success grounded in cultural respe
   
 Dom Starsia is a member of the third class of Alfie Jacques Ambassador Award winners. He is joined by Mike Mitchell, Akwesasne Faithkeeper and lacrosse legend, and Michael Kennedy of Ireland Lacrosse.
   
-The 2026 Alfie Jacques Ambassador Award ceremony will be held in Syracuse, New York, on September 11. Visit [www.alfieaward.com](http://www.alfieaward.com/) for more information.
+The 2026 Alfie Jacques Ambassador Award ceremony will be held in Syracuse, New York, on September 11. Visit [alfieaward.com](http://alfieaward.com/) for more information.
